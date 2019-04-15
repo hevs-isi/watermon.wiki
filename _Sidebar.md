@@ -1,4 +1,4 @@
 * [Home](https://github.com/hevs-isi/watermon/wiki)
 * [Capteurs]
-  * [Emplacements]
+  * [Emplacements](https://github.com/hevs-isi/watermon/wiki/Emplacements)
   * [Technique]
